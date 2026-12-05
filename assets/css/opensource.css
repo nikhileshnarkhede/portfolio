@@ -1,0 +1,148 @@
+/* ===========================
+   OPEN SOURCE — dark section
+   One place for every public repo: Claude plugins, research code,
+   AI tools and article companion code. Follows DESIGN.md: black
+   canvas, dark-surface cards, Apple Blue only for links.
+   =========================== */
+
+.oss-intro {
+    max-width: 680px;
+    margin: -1.75rem auto 3rem;
+    text-align: center;
+    font-family: var(--font-body);
+    font-size: 1.0625rem;
+    line-height: 1.47;
+    letter-spacing: -0.374px;
+    color: var(--text-secondary-dark);
+}
+
+.oss-group + .oss-group { margin-top: 3.5rem; }
+
+.oss-group-head { margin-bottom: 1.25rem; }
+
+.oss-group-title {
+    font-family: var(--font-display);
+    font-size: 1.3125rem;
+    font-weight: 600;
+    line-height: 1.19;
+    letter-spacing: 0.231px;
+    color: var(--white);
+}
+
+.oss-group-note {
+    margin-top: 0.4rem;
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    line-height: 1.43;
+    letter-spacing: -0.224px;
+    color: var(--text-secondary-dark);
+}
+
+.oss-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+}
+
+/* Four cards read better as 2 x 2 than as 3 + 1 */
+@media (min-width: 900px) {
+    .oss-grid--pairs { grid-template-columns: repeat(2, 1fr); }
+}
+
+.oss-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--ds-3);
+    padding: 1.5rem 1.5rem 1.35rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow-card);
+    transition: box-shadow 0.3s ease, background 0.3s ease;
+}
+.oss-card:hover { background: var(--ds-4); }
+
+.oss-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.9rem;
+}
+
+.oss-badge {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: -0.08px;
+    color: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    padding: 2px 10px;
+    border-radius: 980px;
+}
+
+.oss-badge--status {
+    color: var(--white);
+    border-color: rgba(255, 255, 255, 0.55);
+}
+.oss-badge--status::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 6px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.8);
+    vertical-align: 1px;
+}
+
+.oss-card h4 {
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.19;
+    letter-spacing: 0.231px;
+    color: var(--white);
+    margin-bottom: 0.6rem;
+}
+
+.oss-card p {
+    flex: 1;
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    line-height: 1.47;
+    letter-spacing: -0.224px;
+    color: var(--text-secondary-dark);
+    margin-bottom: 1rem;
+}
+
+.oss-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+
+.oss-tags span {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    letter-spacing: -0.08px;
+    background: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.72);
+    padding: 3px 10px;
+    border-radius: 980px;
+}
+
+.oss-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.1rem; }
+
+.oss-links a {
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    letter-spacing: -0.224px;
+    color: var(--link-dark);
+}
+.oss-links a:hover { text-decoration: underline; }
+.oss-links a:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+.oss-footer { text-align: center; margin-top: 3rem; }
+
+@media (max-width: 768px) {
+    .oss-intro { margin-top: -1.25rem; font-size: 1rem; }
+    .oss-card  { padding: 1.25rem; }
+}

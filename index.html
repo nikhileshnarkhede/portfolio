@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="assets/css/certifications.css">
     <link rel="stylesheet" href="assets/css/scroll.css">
     <link rel="stylesheet" href="assets/css/landing.css">
+    <link rel="stylesheet" href="assets/css/opensource.css">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <script src="https://d3js.org/d3.v7.min.js"></script>
 </head>
@@ -25,6 +26,7 @@
                 <li><a href="#publications">Publications</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#open-source">Open Source</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
             <div class="hamburger">
@@ -48,6 +50,7 @@
             <p class="hero-sub">Bridging machine learning and deep learning with real-world applications  interpretable, scalable, and production-ready.</p>
             <div class="cta-buttons">
                 <a href="#projects" class="btn btn-primary">View projects</a>
+                <a href="#open-source" class="btn btn-secondary">Open source work</a>
                 <a href="#contact" class="btn btn-secondary">Get in touch</a>
                 <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7447323018998988800" target="_blank" class="btn btn-pill-dark">Read my newsletter</a>
             </div>
@@ -741,6 +744,142 @@
 
             <div class="certs-footer reveal">
                 <a href="https://www.linkedin.com/in/nikhileshnarkhede/details/certifications/" target="_blank" rel="noopener" class="btn btn-pill-light">View all 23 certifications on LinkedIn &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Open Source — Dark ===== -->
+    <section id="open-source" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title reveal">Open Source</h2>
+            <p class="oss-intro reveal">Everything I&rsquo;ve released publicly, in one place: Claude plugins, the code behind my papers, AI tools, and companion code for my <em>Weights &amp; Real Life</em> articles.</p>
+
+            <!-- Group 1: Claude plugins -->
+            <div class="oss-group">
+                <div class="oss-group-head reveal">
+                    <h3 class="oss-group-title">Claude plugins</h3>
+                    <p class="oss-group-note">Submitted to the Claude plugin directory. All three passed the security scan and are waiting for Anthropic&rsquo;s review.</p>
+                </div>
+                <div class="oss-grid" data-stagger="90">
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge oss-badge--status">In review</span><span class="oss-badge">MIT</span></div>
+                        <h4>Research Paper Writing</h4>
+                        <p>A Claude skill that drafts and revises a research paper one paragraph at a time, links every claim and number to its source, applies TMLR and arXiv LaTeX rules, and checks the paper the way a referee would, down to a mock referee report and replies to reviewers.</p>
+                        <div class="oss-tags"><span>Claude Skills</span><span>LaTeX</span><span>Peer Review</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/research-paper-writing" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+                    </article>
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge oss-badge--status">In review</span><span class="oss-badge">MIT</span></div>
+                        <h4>Contract-Driven Dev</h4>
+                        <p>A Claude Code plugin that builds a large project from one spec, piece by piece. Eleven slash commands, seven agents and four hooks split the spec into sub-specs with build contracts, then test and review each piece independently before it reaches main.</p>
+                        <div class="oss-tags"><span>Claude Code</span><span>AI Agents</span><span>Spec-Driven Dev</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/spec-driven-dev" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+                    </article>
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge oss-badge--status">In review</span><span class="oss-badge">MIT</span></div>
+                        <h4>Git Team Workflow</h4>
+                        <p>A Claude plugin that gives teams new to Git a simple GitHub and Slack workflow: share work to dev, catch up on teammates&rsquo; changes, and stamp approved versions on main with a tag and a release page. Every step is explained in plain language.</p>
+                        <div class="oss-tags"><span>Claude Plugin</span><span>Git</span><span>Slack</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/team-flow" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Group 2: Research code -->
+            <div class="oss-group">
+                <div class="oss-group-head reveal">
+                    <h3 class="oss-group-title">Research code</h3>
+                    <p class="oss-group-note">The code behind my papers, released so the results can be reproduced.</p>
+                </div>
+                <div class="oss-grid" data-stagger="90">
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge">arXiv 2026</span><span class="oss-badge">MIT</span></div>
+                        <h4>TrustGate</h4>
+                        <p>An audit of confidence in fast decision models and an open LLM (Qwen3-8B) for automated triage, with a confidence-gated cascade: fast model first, LLM for what it defers, human for the rest. Runs on one 8&nbsp;GB GPU with open weights.</p>
+                        <div class="oss-tags"><span>Calibration</span><span>LLM Evaluation</span><span>PyTorch</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/TrustGate" target="_blank" rel="noopener">View on GitHub &rarr;</a><a href="https://arxiv.org/abs/2612.00235" target="_blank" rel="noopener">Read the paper &rarr;</a></div>
+                    </article>
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge">IJIDeM 2026</span><span class="oss-badge">MIT</span></div>
+                        <h4>SymbOptAI</h4>
+                        <p>Symbolic regression, deep neural networks and NSGA-II multi-objective optimization in one framework that finds interpretable equations linking 3D-printing parameters to six mechanical properties.</p>
+                        <div class="oss-tags"><span>Symbolic Regression</span><span>NSGA-II</span><span>Additive Mfg.</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/SymbOptAI" target="_blank" rel="noopener">View on GitHub &rarr;</a><a href="https://doi.org/10.1007/s12008-026-02637-y" target="_blank" rel="noopener">Read the paper &rarr;</a></div>
+                    </article>
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge">Reproduction</span></div>
+                        <h4>PINN for IGBT Remaining Useful Life</h4>
+                        <p>A config-driven reproduction of a physics-informed neural network that estimates the remaining useful life of IGBT power devices from the NASA Ageing dataset, with monotonic and boundary physics constraints in the loss.</p>
+                        <div class="oss-tags"><span>PINN</span><span>Time Series</span><span>MLflow</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/PINN_NASA_AGING_DATA" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Group 3: AI tools & apps -->
+            <div class="oss-group">
+                <div class="oss-group-head reveal">
+                    <h3 class="oss-group-title">AI tools &amp; apps</h3>
+                    <p class="oss-group-note">Working applications you can fork and run yourself.</p>
+                </div>
+                <div class="oss-grid oss-grid--pairs" data-stagger="90">
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge">Live</span><span class="oss-badge">MIT</span></div>
+                        <h4>Portfolio AI Clone</h4>
+                        <p>The RAG chatbot on this site, packaged so anyone can run it on their own resume: LangGraph and FAISS retrieval, Groq-hosted LLMs, a URL allowlist against made-up links, an offline evaluation suite and a Docker image.</p>
+                        <div class="oss-tags"><span>RAG</span><span>LangGraph</span><span>Docker</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/portfolio-chatbot" target="_blank" rel="noopener">View on GitHub &rarr;</a><a href="https://nikhileshportfoliochatbot.streamlit.app/" target="_blank" rel="noopener">Try it &rarr;</a></div>
+                    </article>
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge">Python</span></div>
+                        <h4>Job Application Assistant</h4>
+                        <p>A LangGraph pipeline that reads a job description, ranks your GitHub projects against it, and writes an ATS-optimized resume, cover letter and outreach email, with a Streamlit interface and Docker support.</p>
+                        <div class="oss-tags"><span>LangGraph</span><span>LLMs</span><span>Streamlit</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/job-application-assistant" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+                    </article>
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge">Python</span></div>
+                        <h4>Chat with YouTube Videos</h4>
+                        <p>A Streamlit app that answers questions about any YouTube video from its transcript, using sentence-transformer embeddings and FAISS search with maximal marginal relevance.</p>
+                        <div class="oss-tags"><span>RAG</span><span>FAISS</span><span>Streamlit</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/Chat_with_YouTube_Video" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+                    </article>
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge">JavaScript</span></div>
+                        <h4>Streamlit Keep-Alive</h4>
+                        <p>A GitHub Actions and Playwright bot that wakes a sleeping Streamlit app on a schedule, so demos are up when someone opens them.</p>
+                        <div class="oss-tags"><span>GitHub Actions</span><span>Playwright</span><span>Automation</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/streamlit-keepalive." target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Group 4: Article companion code -->
+            <div class="oss-group">
+                <div class="oss-group-head reveal">
+                    <h3 class="oss-group-title">Code from my articles</h3>
+                    <p class="oss-group-note">Runnable companions to my <em>Weights &amp; Real Life</em> newsletter.</p>
+                </div>
+                <div class="oss-grid" data-stagger="90">
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge">MIT</span></div>
+                        <h4>The AI Harness</h4>
+                        <p>A minimal, working AI agent harness in plain Python, one small file per part (loop, tools, context, memory, guardrails), then rebuilt in LangGraph to show which parts a framework absorbs.</p>
+                        <div class="oss-tags"><span>AI Agents</span><span>LangGraph</span><span>Python</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/the-ai-harness" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+                    </article>
+                    <article class="oss-card reveal">
+                        <div class="oss-card-meta"><span class="oss-badge">Python</span></div>
+                        <h4>Stop Hiring Your AI After One Question</h4>
+                        <p>An LLM evaluation &ldquo;trial week&rdquo;: an eval set, a scorecard, a pass rate with a Wilson interval, and a gate that fails CI when the score drops. Runs with a mock model, an offline small LLM, or a hosted one.</p>
+                        <div class="oss-tags"><span>LLM Evaluation</span><span>CI</span><span>pytest</span></div>
+                        <div class="oss-links"><a href="https://github.com/nikhileshnarkhede/stop-hiring-ai-after-one-question" target="_blank" rel="noopener">View on GitHub &rarr;</a><a href="https://www.linkedin.com/pulse/stop-hiring-your-ai-after-one-question-nikhilesh-narkhede-hxj8c" target="_blank" rel="noopener">Read the article &rarr;</a></div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="oss-footer reveal">
+                <a href="https://github.com/nikhileshnarkhede?tab=repositories" target="_blank" rel="noopener" class="btn btn-pill-dark">See all repositories on GitHub &rarr;</a>
             </div>
         </div>
     </section>
