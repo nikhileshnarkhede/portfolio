@@ -1225,8 +1225,14 @@ body {
     background: #30d158;
     vertical-align: 1px;
 }
-@media (prefers-reduced-motion: no-preference) {
-    .sheet-status::before { animation: live-blink 2s ease-in-out infinite; }
+.sheet-status::before { animation: live-blink 2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+    .sheet-status::before { animation: live-fade 2s ease-in-out infinite; }
+}
+/* reduced-motion version: opacity only, nothing moves or grows */
+@keyframes live-fade {
+    0%, 100% { opacity: 1; }
+    50%      { opacity: 0.3; }
 }
 /* shared "live" blink: dot fades and sends out a soft green ring */
 @keyframes live-blink {

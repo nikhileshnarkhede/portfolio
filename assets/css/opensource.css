@@ -95,8 +95,10 @@
 }
 
 /* live indicator: the dot blinks and sends out a soft ring, like an on-air light */
-@media (prefers-reduced-motion: no-preference) {
-    .oss-badge--status::before { animation: live-blink 2s ease-in-out infinite; }
+.oss-badge--status::before { animation: live-blink 2s ease-in-out infinite; }
+/* reduced motion: keep a gentle fade (no ring), so it still reads as live */
+@media (prefers-reduced-motion: reduce) {
+    .oss-badge--status::before { animation: live-fade 2s ease-in-out infinite; }
 }
 /* live-blink keyframes are defined in style.css */
 

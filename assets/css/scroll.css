@@ -189,8 +189,9 @@ html.hash-instant .reveal-fade.in {
     background: #2997ff;
     flex-shrink: 0;
 }
-@media (prefers-reduced-motion: no-preference) {
-    .now-dot { animation: now-dot-pulse 2s ease-in-out infinite; }
+.now-dot { animation: now-dot-pulse 2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+    .now-dot { animation: live-fade 2s ease-in-out infinite; }
 }
 @keyframes now-dot-pulse {
     0%   { opacity: 1;    box-shadow: 0 0 0 0 rgba(41, 151, 255, 0.7); }
