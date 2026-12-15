@@ -89,9 +89,16 @@
     height: 6px;
     margin-right: 6px;
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.8);
+    background: #30d158;
+    box-shadow: 0 0 6px rgba(48, 209, 88, 0.8);
     vertical-align: 1px;
 }
+
+/* live indicator: the dot blinks and sends out a soft ring, like an on-air light */
+@media (prefers-reduced-motion: no-preference) {
+    .oss-badge--status::before { animation: live-blink 2s ease-in-out infinite; }
+}
+/* live-blink keyframes are defined in style.css */
 
 .oss-card h4 {
     font-family: var(--font-display);

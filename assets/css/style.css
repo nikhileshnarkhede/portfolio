@@ -1214,6 +1214,26 @@ body {
     font-weight: 400;
     color: #30d158;
 }
+/* green "online" dot that blinks, matching the Live badges */
+.sheet-status::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 5px;
+    border-radius: 50%;
+    background: #30d158;
+    vertical-align: 1px;
+}
+@media (prefers-reduced-motion: no-preference) {
+    .sheet-status::before { animation: live-blink 2s ease-in-out infinite; }
+}
+/* shared "live" blink: dot fades and sends out a soft green ring */
+@keyframes live-blink {
+    0%   { opacity: 1;    box-shadow: 0 0 0 0 rgba(48, 209, 88, 0.7); }
+    50%  { opacity: 0.35; box-shadow: 0 0 0 5px rgba(48, 209, 88, 0); }
+    100% { opacity: 1;    box-shadow: 0 0 0 0 rgba(48, 209, 88, 0); }
+}
 
 /* iframe + loading state */
 #sheet-body {

@@ -176,6 +176,28 @@ html.hash-instant .reveal-fade.in {
     white-space: nowrap;
 }
 
+/* current role: a small accent dot that pulses, like the hero eyebrow */
+.exp-date--current {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+.now-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #2997ff;
+    flex-shrink: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+    .now-dot { animation: now-dot-pulse 2s ease-in-out infinite; }
+}
+@keyframes now-dot-pulse {
+    0%   { opacity: 1;    box-shadow: 0 0 0 0 rgba(41, 151, 255, 0.7); }
+    50%  { opacity: 0.35; box-shadow: 0 0 0 5px rgba(41, 151, 255, 0); }
+    100% { opacity: 1;    box-shadow: 0 0 0 0 rgba(41, 151, 255, 0); }
+}
+
 .exp-index {
     font-family: var(--font-display);
     font-size: 2.6rem;
