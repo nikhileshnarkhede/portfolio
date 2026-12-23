@@ -1,11 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Interactive Data Visualization Platform | Nikhilesh Narkhede</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="../assets/css/style.css?v=20270102">
+    <link rel="stylesheet" href="project.css?v=20270102">
 </head>
 <body>
     <nav class="navbar">
@@ -20,12 +20,28 @@
     </nav>
 
     <header class="project-hero">
-        <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
-        <h1>&#x1F4CA; Interactive Data Visualization &amp; Analytics Platform</h1>
+        <a href="../index.html#projects" class="back-link"><span class="arrow" aria-hidden="true">&larr;</span> Back to Projects</a>
+        <h1>Interactive Data Visualization &amp; Analytics Platform</h1>
         <p>Multi-view dashboards for exploratory data analysis with dynamic charts and visual components</p>
     </header>
 
     <main class="project-detail">
+        <section class="lab">
+            <h2>How it works</h2>
+            <figure>
+                <div class="lab-frame">
+                    <canvas role="img" aria-label="A scatter plot, a bar chart and a monthly chart share one data set. A selection in the first updates the other two."></canvas>
+                    <ol class="lab-steps">
+                        <li><button type="button"><b>Plot</b>Every record is one dot.</button></li>
+                        <li><button type="button"><b>Add views</b>The same records, counted by group and by month.</button></li>
+                        <li><button type="button"><b>Select</b>A selection updates every view at once.</button></li>
+                        <li><button type="button"><b>Read</b>The views together give the answer.</button></li>
+                    </ol>
+                </div>
+                <figcaption><span>150 made-up records. When it ends, move across the big chart to make your own selection.</span><button type="button" class="lab-again">Play again</button></figcaption>
+            </figure>
+        </section>
+
         <section>
             <h2>Project Overview</h2>
             <ul class="highlight-list">
@@ -40,9 +56,9 @@
         <section>
             <h2>Repository</h2>
             <div class="repo-card">
-                <h3>&#x1F4CA; Data Visualization Final Project</h3>
+                <h3>Data Visualization Final Project</h3>
                 <p>Interactive data visualization platform with multi-view dashboards enabling exploratory data analysis from multiple perspectives using HTML, CSS, JavaScript, and Python.</p>
-                <a href="https://github.com/nikhileshnarkhede/Data-Visualization-Final-Project" target="_blank" class="repo-link">View on GitHub &rarr;</a>
+                <a href="https://github.com/nikhileshnarkhede/Data-Visualization-Final-Project" target="_blank" class="repo-link">View on GitHub <span class="arrow" aria-hidden="true">&rarr;</span></a>
             </div>
         </section>
 
@@ -61,8 +77,16 @@
     </main>
 
     <footer class="footer">
-        <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+        <div class="footer-inner">
+            <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+            <button id="motion-toggle" type="button" hidden>Turn animations off</button>
+        </div>
     </footer>
+<script src="../assets/js/motion.js"></script>
+<script src="../assets/js/lab.js"></script>
+<script src="scenes/data-visualization-platform.js"></script>
+<script src="../assets/js/dust.js"></script>
+<script src="../assets/js/flyer.js"></script>
 </body>
 </html>
 

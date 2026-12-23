@@ -4,9 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Credit Risk &amp; Loan Default Prediction | Nikhilesh Narkhede</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="project.css">
-    <link rel="stylesheet" href="../assets/css/scroll.css">
+    <link rel="stylesheet" href="../assets/css/style.css?v=20270102">
+    <link rel="stylesheet" href="project.css?v=20270102">
 </head>
 <body>
     <nav class="navbar">
@@ -21,53 +20,76 @@
     </nav>
 
     <header class="project-hero">
-        <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
-        <h1>&#x1F4B3; Applied ML for Credit Risk &amp; Loan Default Prediction</h1>
+        <a href="../index.html#projects" class="back-link"><span class="arrow" aria-hidden="true">&larr;</span> Back to Projects</a>
+        <h1>Applied ML for Credit Risk &amp; Loan Default Prediction</h1>
         <p>Supervised ML models predicting payday loan default risk using LightGBM, CatBoost, and neural networks</p>
     </header>
 
     <main class="project-detail">
+        <section class="lab">
+            <h2>How it works</h2>
+            <figure>
+                <div class="lab-frame">
+                    <canvas role="img" aria-label="Ninety borrowers on a chart. Decision trees are added one by one until the risky area is outlined, then a cutoff decides who is declined."></canvas>
+                    <ol class="lab-steps">
+                        <li><button type="button"><b>Look</b>Each dot is a past borrower.</button></li>
+                        <li><button type="button"><b>First tree</b>One question splits the chart in two.</button></li>
+                        <li><button type="button"><b>Boost</b>Every new tree corrects the mistakes left so far.</button></li>
+                        <li><button type="button"><b>Decide</b>A cutoff turns risk into a yes or a no.</button></li>
+                    </ol>
+                </div>
+                <figcaption><span>A small boosted-tree model, trained in your browser on 90 made-up borrowers. When it ends, move across the chart to change the cutoff.</span><button type="button" class="lab-again">Play again</button></figcaption>
+            </figure>
+        </section>
+
         <section>
-            <h2 class="reveal">Project Overview</h2>
-            <ul class="highlight-list reveal" data-stagger="60">
-                <li class="reveal">Developed supervised machine learning models to predict payday loan default risk using structured financial and behavioral data</li>
-                <li class="reveal">Performed data preprocessing and feature engineering to improve signal quality and model generalization</li>
-                <li class="reveal">Evaluated multiple classification algorithms, identifying LightGBM and CatBoost as top-performing models compared to baseline approaches</li>
-                <li class="reveal">Built a feedforward neural network (FFN) to benchmark deep learning performance against traditional ML models</li>
-                <li class="reveal">Assessed model performance using appropriate classification metrics to guide model selection and tuning</li>
-                <li class="reveal">Demonstrated real-world risk modeling skills applicable to finance, lending, and decision-support systems</li>
+            <h2>Project Overview</h2>
+            <ul class="highlight-list">
+                <li>Developed supervised machine learning models to predict payday loan default risk using structured financial and behavioral data</li>
+                <li>Performed data preprocessing and feature engineering to improve signal quality and model generalization</li>
+                <li>Evaluated multiple classification algorithms, identifying LightGBM and CatBoost as top-performing models compared to baseline approaches</li>
+                <li>Built a feedforward neural network (FFN) to benchmark deep learning performance against traditional ML models</li>
+                <li>Assessed model performance using appropriate classification metrics to guide model selection and tuning</li>
+                <li>Demonstrated real-world risk modeling skills applicable to finance, lending, and decision-support systems</li>
             </ul>
         </section>
 
         <section>
-            <h2 class="reveal">Repository</h2>
-            <div class="repo-card reveal reveal--scale">
-                <h3>&#x1F4B0; Payday Loan Defaulter Prediction</h3>
+            <h2>Repository</h2>
+            <div class="repo-card">
+                <h3>Payday Loan Defaulter Prediction</h3>
                 <p>Machine learning models for credit risk assessment predicting payday loan defaults using LightGBM, CatBoost, and feedforward neural networks.</p>
-                <a href="https://github.com/nikhileshnarkhede/Payday-Loan-Defaulter-Prediction" target="_blank" class="repo-link">View on GitHub &rarr;</a>
+                <a href="https://github.com/nikhileshnarkhede/Payday-Loan-Defaulter-Prediction" target="_blank" class="repo-link">View on GitHub <span class="arrow" aria-hidden="true">&rarr;</span></a>
             </div>
         </section>
 
-        <div class="skills-section reveal reveal--scale">
+        <div class="skills-section">
             <h3>Technologies Used</h3>
-            <div class="tech-tags" data-stagger="45">
-                <span class="reveal reveal--scale">Python</span>
-                <span class="reveal reveal--scale">Machine Learning</span>
-                <span class="reveal reveal--scale">Classification</span>
-                <span class="reveal reveal--scale">LightGBM</span>
-                <span class="reveal reveal--scale">CatBoost</span>
-                <span class="reveal reveal--scale">Neural Networks</span>
-                <span class="reveal reveal--scale">Feature Engineering</span>
-                <span class="reveal reveal--scale">Model Evaluation</span>
-                <span class="reveal reveal--scale">Applied Data Science</span>
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>Machine Learning</span>
+                <span>Classification</span>
+                <span>LightGBM</span>
+                <span>CatBoost</span>
+                <span>Neural Networks</span>
+                <span>Feature Engineering</span>
+                <span>Model Evaluation</span>
+                <span>Applied Data Science</span>
             </div>
         </div>
     </main>
 
     <footer class="footer">
-        <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+        <div class="footer-inner">
+            <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+            <button id="motion-toggle" type="button" hidden>Turn animations off</button>
+        </div>
     </footer>
-    <script src="../assets/js/scroll.js"></script>
+<script src="../assets/js/motion.js"></script>
+<script src="../assets/js/lab.js"></script>
+<script src="scenes/credit-risk-prediction.js"></script>
+<script src="../assets/js/dust.js"></script>
+<script src="../assets/js/flyer.js"></script>
 </body>
 </html>
 

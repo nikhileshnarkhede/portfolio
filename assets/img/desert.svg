@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
+<defs><linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6EEDC"/><stop offset=".55" stop-color="#FBE9C4"/><stop offset=".8" stop-color="#EFC88C"/></linearGradient>
+<radialGradient id="g"><stop offset="0" stop-color="#FFFDF5"/><stop offset=".3" stop-color="#FFF3D2"/><stop offset="1" stop-color="#FFE9B8" stop-opacity="0"/></radialGradient>
+<linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9BD83"/><stop offset="1" stop-color="#F2D3A0"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDB96F"/><stop offset="1" stop-color="#D89A55"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7A658"/><stop offset="1" stop-color="#C07C3E"/></linearGradient>
+<filter id="n"><feTurbulence baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 .35 0 0 0 0 .2 0 0 0 0 .08 0 0 0 .22 0"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs>
+<rect width="1600" height="900" fill="url(#k)"/><circle cx="1220" cy="520" r="270" fill="url(#g)"/><circle cx="1220" cy="520" r="62" fill="#FFFCF0"/>
+<path fill="url(#a)" d="M0 650C180 630 300 570 430 585S700 680 880 650s330-95 470-70 180 50 250 40V900H0Z"/>
+<g id="m"><path fill="url(#b)" d="M0 760C200 740 420 640 610 655 760 700 900 760 1100 745s340-60 500-95V900H0Z"/><path fill="#B9763C" d="M610 655C650 700 560 760 700 830L1010 757C860 750 730 693 610 655Z" opacity=".8"/></g>
+<path id="f" fill="url(#c)" d="M0 850C250 830 520 870 760 850s330-110 520-100q180 50 320 40V900H0Z"/>
+<path fill="#A4622E" opacity=".75" d="M1280 750C1330 790 1230 850 1370 900h230V790Q1460 800 1280 750Z"/>
+<use href="#f" filter="url(#n)"/></svg>

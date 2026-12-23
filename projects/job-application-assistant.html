@@ -4,9 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Job Application Assistant | Nikhilesh Narkhede</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="project.css">
-    <link rel="stylesheet" href="../assets/css/scroll.css">
+    <link rel="stylesheet" href="../assets/css/style.css?v=20270102">
+    <link rel="stylesheet" href="project.css?v=20270102">
 </head>
 <body>
     <nav class="navbar">
@@ -21,52 +20,75 @@
     </nav>
 
     <header class="project-hero">
-        <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
-        <h1>&#x1F4BC; Job Application Assistant</h1>
+        <a href="../index.html#projects" class="back-link"><span class="arrow" aria-hidden="true">&larr;</span> Back to Projects</a>
+        <h1>Job Application Assistant</h1>
         <p>LLM-Powered AI application automating resume customization, cover letter generation, and job-specific content creation</p>
     </header>
 
     <main class="project-detail">
+        <section class="lab">
+            <h2>How it works</h2>
+            <figure>
+                <div class="lab-frame">
+                    <canvas role="img" aria-label="A job post is read, its key needs are marked, the matching resume lines move to the top, and a cover letter is written from them."></canvas>
+                    <ol class="lab-steps">
+                        <li><button type="button"><b>Read</b>The job post is taken in line by line.</button></li>
+                        <li><button type="button"><b>Find needs</b>The skills the employer asks for are marked.</button></li>
+                        <li><button type="button"><b>Tailor</b>Resume lines that match move to the top.</button></li>
+                        <li><button type="button"><b>Write</b>A cover letter is drafted from those lines.</button></li>
+                    </ol>
+                </div>
+                <figcaption><span>Made-up job post and resume. Lines are reordered, never invented.</span><button type="button" class="lab-again">Play again</button></figcaption>
+            </figure>
+        </section>
+
         <section>
-            <h2 class="reveal">Project Overview</h2>
-            <ul class="highlight-list reveal" data-stagger="60">
-                <li class="reveal">Designed and developed an end-to-end AI application that assists job seekers by automating resume customization, cover letter generation, and job-specific content creation using Large Language Models (LLMs)</li>
-                <li class="reveal">Implemented NLP-driven pipelines to process job descriptions and user inputs, enabling context-aware and role-specific application outputs</li>
-                <li class="reveal">Applied prompt engineering techniques to ensure consistent, structured, and ATS-optimized responses across multiple job roles and industries</li>
-                <li class="reveal">Built modular and reusable application components, allowing scalable extension to additional job types, prompts, and AI workflows</li>
-                <li class="reveal">Focused on real-world AI application design, translating ambiguous user requirements into a functional, user-centric GenAI system</li>
-                <li class="reveal">Demonstrated applied AI engineering skills by integrating LLM APIs into a production-style workflow rather than standalone model experimentation</li>
+            <h2>Project Overview</h2>
+            <ul class="highlight-list">
+                <li>Designed and developed an end-to-end AI application that assists job seekers by automating resume customization, cover letter generation, and job-specific content creation using Large Language Models (LLMs)</li>
+                <li>Implemented NLP-driven pipelines to process job descriptions and user inputs, enabling context-aware and role-specific application outputs</li>
+                <li>Applied prompt engineering techniques to ensure consistent, structured, and ATS-optimized responses across multiple job roles and industries</li>
+                <li>Built modular and reusable application components, allowing scalable extension to additional job types, prompts, and AI workflows</li>
+                <li>Focused on real-world AI application design, translating ambiguous user requirements into a functional, user-centric GenAI system</li>
+                <li>Demonstrated applied AI engineering skills by integrating LLM APIs into a production-style workflow rather than standalone model experimentation</li>
             </ul>
         </section>
 
         <section>
-            <h2 class="reveal">Repository</h2>
-            <div class="repo-card reveal reveal--scale">
-                <h3>&#x1F4BC; Job Application Assistant</h3>
+            <h2>Repository</h2>
+            <div class="repo-card">
+                <h3>Job Application Assistant</h3>
                 <p>LLM-powered AI application with NLP pipelines for automated resume customization, cover letter generation, and ATS-optimized job application content.</p>
-                <a href="https://github.com/nikhileshnarkhede/job-application-assistant" target="_blank" class="repo-link">View on GitHub &rarr;</a>
+                <a href="https://github.com/nikhileshnarkhede/job-application-assistant" target="_blank" class="repo-link">View on GitHub <span class="arrow" aria-hidden="true">&rarr;</span></a>
             </div>
         </section>
 
-        <div class="skills-section reveal reveal--scale">
+        <div class="skills-section">
             <h3>Technologies Used</h3>
-            <div class="tech-tags" data-stagger="45">
-                <span class="reveal reveal--scale">Python</span>
-                <span class="reveal reveal--scale">Generative AI</span>
-                <span class="reveal reveal--scale">Large Language Models</span>
-                <span class="reveal reveal--scale">NLP</span>
-                <span class="reveal reveal--scale">Prompt Engineering</span>
-                <span class="reveal reveal--scale">AI Application Development</span>
-                <span class="reveal reveal--scale">Automation</span>
-                <span class="reveal reveal--scale">API Integration</span>
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>Generative AI</span>
+                <span>Large Language Models</span>
+                <span>NLP</span>
+                <span>Prompt Engineering</span>
+                <span>AI Application Development</span>
+                <span>Automation</span>
+                <span>API Integration</span>
             </div>
         </div>
     </main>
 
     <footer class="footer">
-        <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+        <div class="footer-inner">
+            <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+            <button id="motion-toggle" type="button" hidden>Turn animations off</button>
+        </div>
     </footer>
-    <script src="../assets/js/scroll.js"></script>
+<script src="../assets/js/motion.js"></script>
+<script src="../assets/js/lab.js"></script>
+<script src="scenes/job-application-assistant.js"></script>
+<script src="../assets/js/dust.js"></script>
+<script src="../assets/js/flyer.js"></script>
 </body>
 </html>
 
