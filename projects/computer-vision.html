@@ -4,9 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Computer Vision Systems | Nikhilesh Narkhede</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="project.css">
-    <link rel="stylesheet" href="../assets/css/scroll.css">
+    <link rel="stylesheet" href="../assets/css/style.css?v=20270105">
+    <link rel="stylesheet" href="project.css?v=20270105">
 </head>
 <body>
     <nav class="navbar">
@@ -21,71 +20,92 @@
     </nav>
 
     <header class="project-hero">
-        <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
-        <h1>&#x1F441;&#xFE0F; End-to-End Computer Vision Systems</h1>
+        <a href="../index.html#projects" class="back-link"><span class="arrow" aria-hidden="true">&larr;</span> Back to Projects</a>
+        <h1>End-to-End Computer Vision Systems</h1>
         <p>CNN-based pipelines for image classification, object detection, facial recognition, and medical image diagnosis</p>
     </header>
 
     <main class="project-detail">
+        <section class="lab">
+            <h2>How it works</h2>
+            <figure>
+                <div class="lab-frame">
+                    <canvas role="img" aria-label="A face is found in a photo, its landmarks are marked, it becomes a row of numbers, and the numbers match one known person."></canvas>
+                    <ol class="lab-steps">
+                        <li><button type="button"><b>Detect</b>Boxes of several sizes search the photo for a face.</button></li>
+                        <li><button type="button"><b>Align</b>Five landmarks fix the eyes, nose and mouth.</button></li>
+                        <li><button type="button"><b>Encode</b>A network turns the face into a row of numbers.</button></li>
+                        <li><button type="button"><b>Match</b>The person with the closest numbers wins.</button></li>
+                    </ol>
+                </div>
+                <figcaption><span>Drawn example of the face recognition project. The match is worked out from the bars you see.</span><button type="button" class="lab-again">Play again</button></figcaption>
+            </figure>
+        </section>
+
         <section>
-            <h2 class="reveal">Project Overview</h2>
-            <ul class="highlight-list reveal" data-stagger="60">
-                <li class="reveal">Designed and implemented multiple CNN-based computer vision pipelines for image classification, object detection, and facial recognition</li>
-                <li class="reveal">Built face detection and recognition systems using MTCNN and VGGFace embeddings to identify and verify human faces</li>
-                <li class="reveal">Applied transfer learning techniques by fine-tuning ImageNet-pretrained models to improve accuracy on limited datasets</li>
-                <li class="reveal">Developed deep CNN models for handwritten digit classification (MNIST) and medical image diagnosis using chest X-ray images</li>
-                <li class="reveal">Preprocessed and augmented image datasets to enhance model robustness and generalization</li>
-                <li class="reveal">Evaluated model performance across multiple vision tasks, emphasizing accuracy, generalization, and inference reliability</li>
+            <h2>Project Overview</h2>
+            <ul class="highlight-list">
+                <li>Designed and implemented multiple CNN-based computer vision pipelines for image classification, object detection, and facial recognition</li>
+                <li>Built face detection and recognition systems using MTCNN and VGGFace embeddings to identify and verify human faces</li>
+                <li>Applied transfer learning techniques by fine-tuning ImageNet-pretrained models to improve accuracy on limited datasets</li>
+                <li>Developed deep CNN models for handwritten digit classification (MNIST) and medical image diagnosis using chest X-ray images</li>
+                <li>Preprocessed and augmented image datasets to enhance model robustness and generalization</li>
+                <li>Evaluated model performance across multiple vision tasks, emphasizing accuracy, generalization, and inference reliability</li>
             </ul>
         </section>
 
         <section>
-            <h2 class="reveal">Repositories</h2>
-            <div class="repo-cards" data-stagger="90">
-                <div class="repo-card reveal reveal--scale">
-                <h3>&#x1F464; Face Detection &amp; Recognition</h3>
+            <h2>Repositories</h2>
+            <div class="repo-cards">
+                <div class="repo-card">
+                <h3>Face Detection &amp; Recognition</h3>
                     <p>Face detection and recognition system using MTCNN and VGGFace embeddings to identify and verify human faces in images.</p>
-                <a href="https://github.com/nikhileshnarkhede/Face-Detection-and-Face-recognition-" target="_blank" class="repo-link">View on GitHub &rarr;</a>
+                <a href="https://github.com/nikhileshnarkhede/Face-Detection-and-Face-recognition-" target="_blank" class="repo-link">View on GitHub <span class="arrow" aria-hidden="true">&rarr;</span></a>
                 </div>
-                <div class="repo-card reveal reveal--scale">
-                <h3>&#x1F501; Transfer Learning with ImageNet</h3>
+                <div class="repo-card">
+                <h3>Transfer Learning with ImageNet</h3>
                     <p>Transfer learning model fine-tuning ImageNet-pretrained architectures to achieve high accuracy on custom image classification tasks.</p>
-                <a href="https://github.com/nikhileshnarkhede/transfer-learning-model-with-generic-image-of-ImageNet" target="_blank" class="repo-link">View on GitHub &rarr;</a>
+                <a href="https://github.com/nikhileshnarkhede/transfer-learning-model-with-generic-image-of-ImageNet" target="_blank" class="repo-link">View on GitHub <span class="arrow" aria-hidden="true">&rarr;</span></a>
                 </div>
-                <div class="repo-card reveal reveal--scale">
-                <h3>&#x1F522; MNIST Classification using CNN</h3>
+                <div class="repo-card">
+                <h3>MNIST Classification using CNN</h3>
                     <p>Deep convolutional neural network for handwritten digit classification achieving high accuracy on the MNIST dataset.</p>
-                <a href="https://github.com/nikhileshnarkhede/MNIST_CLASSIFICATION_USING_CNN" target="_blank" class="repo-link">View on GitHub &rarr;</a>
+                <a href="https://github.com/nikhileshnarkhede/MNIST_CLASSIFICATION_USING_CNN" target="_blank" class="repo-link">View on GitHub <span class="arrow" aria-hidden="true">&rarr;</span></a>
                 </div>
-                <div class="repo-card reveal reveal--scale">
-                <h3>&#x1F3E5; Pneumonia Detection from X-Ray</h3>
+                <div class="repo-card">
+                <h3>Pneumonia Detection from X-Ray</h3>
                     <p>Medical image diagnosis system using CNN to detect pneumonia from chest X-ray images with high classification accuracy.</p>
-                <a href="https://github.com/nikhileshnarkhede/Pneumonia-detection-from-xray-using-CNN" target="_blank" class="repo-link">View on GitHub &rarr;</a>
+                <a href="https://github.com/nikhileshnarkhede/Pneumonia-detection-from-xray-using-CNN" target="_blank" class="repo-link">View on GitHub <span class="arrow" aria-hidden="true">&rarr;</span></a>
                 </div>
             </div>
         </section>
 
-        <div class="skills-section reveal reveal--scale">
+        <div class="skills-section">
             <h3>Technologies Used</h3>
-            <div class="tech-tags" data-stagger="45">
-                <span class="reveal reveal--scale">Python</span>
-                <span class="reveal reveal--scale">Computer Vision</span>
-                <span class="reveal reveal--scale">Deep Learning</span>
-                <span class="reveal reveal--scale">CNNs</span>
-                <span class="reveal reveal--scale">Transfer Learning</span>
-                <span class="reveal reveal--scale">ImageNet</span>
-                <span class="reveal reveal--scale">MTCNN</span>
-                <span class="reveal reveal--scale">VGGFace</span>
-                <span class="reveal reveal--scale">Medical Imaging</span>
-                <span class="reveal reveal--scale">TensorFlow/Keras</span>
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>Computer Vision</span>
+                <span>Deep Learning</span>
+                <span>CNNs</span>
+                <span>Transfer Learning</span>
+                <span>ImageNet</span>
+                <span>MTCNN</span>
+                <span>VGGFace</span>
+                <span>Medical Imaging</span>
+                <span>TensorFlow/Keras</span>
             </div>
         </div>
     </main>
 
     <footer class="footer">
-        <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+        <div class="footer-inner">
+            <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+            <button id="motion-toggle" type="button" hidden>Turn animations off</button>
+        </div>
     </footer>
-    <script src="../assets/js/scroll.js"></script>
+<script src="../assets/js/motion.js?v=20270105"></script>
+<script src="../assets/js/lab.js?v=20270105"></script>
+<script src="scenes/computer-vision.js?v=20270105"></script>
 </body>
 </html>
 

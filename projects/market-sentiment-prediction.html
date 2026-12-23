@@ -4,9 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Real-Time Market Momentum &amp; Sentiment Prediction | Nikhilesh Narkhede</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="project.css">
-    <link rel="stylesheet" href="../assets/css/scroll.css">
+    <link rel="stylesheet" href="../assets/css/style.css?v=20270105">
+    <link rel="stylesheet" href="project.css?v=20270105">
 </head>
 <body>
     <nav class="navbar">
@@ -21,52 +20,73 @@
     </nav>
 
     <header class="project-hero">
-        <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
-        <h1>&#x1F4C8; Real-Time Market Momentum &amp; Sentiment Prediction</h1>
+        <a href="../index.html#projects" class="back-link"><span class="arrow" aria-hidden="true">&larr;</span> Back to Projects</a>
+        <h1>Real-Time Market Momentum &amp; Sentiment Prediction</h1>
         <p>NLP + LSTM system predicting S&amp;P 500 momentum by combining price data with financial news sentiment</p>
     </header>
 
     <main class="project-detail">
+        <section class="lab">
+            <h2>How it works</h2>
+            <figure>
+                <div class="lab-frame">
+                    <canvas role="img" aria-label="A price line and daily news mood are read together by an LSTM, which then calls the next move up or down."></canvas>
+                    <ol class="lab-steps">
+                        <li><button type="button"><b>Price</b>The index price, day by day.</button></li>
+                        <li><button type="button"><b>News</b>Each headline is scored as good or bad mood.</button></li>
+                        <li><button type="button"><b>Remember</b>An LSTM reads eight days at a time and keeps a memory.</button></li>
+                        <li><button type="button"><b>Call</b>It gives the next move, and how sure it is.</button></li>
+                    </ol>
+                </div>
+                <figcaption><span>Made-up prices and headlines. This shows the method, not a real forecast.</span><button type="button" class="lab-again">Play again</button></figcaption>
+            </figure>
+        </section>
+
         <section>
-            <h2 class="reveal">Project Overview</h2>
-            <ul class="highlight-list reveal" data-stagger="60">
-                <li class="reveal">Designed and implemented a real-time deep learning framework to predict S&amp;P 500 market momentum by combining historical price data with financial news sentiment</li>
-                <li class="reveal">Built NLP pipelines to preprocess and encode financial news text for sentiment extraction</li>
-                <li class="reveal">Developed LSTM-based neural networks to model temporal dependencies in time-series market data</li>
-                <li class="reveal">Integrated multimodal features (numerical price signals + textual sentiment features) to improve predictive capability over single-source models</li>
-                <li class="reveal">Evaluated model performance under evolving data conditions, demonstrating adaptability to real-time market updates</li>
-                <li class="reveal">Showcased applied AI system design, combining NLP, deep learning, and time-series modeling into a unified predictive workflow</li>
+            <h2>Project Overview</h2>
+            <ul class="highlight-list">
+                <li>Designed and implemented a real-time deep learning framework to predict S&amp;P 500 market momentum by combining historical price data with financial news sentiment</li>
+                <li>Built NLP pipelines to preprocess and encode financial news text for sentiment extraction</li>
+                <li>Developed LSTM-based neural networks to model temporal dependencies in time-series market data</li>
+                <li>Integrated multimodal features (numerical price signals + textual sentiment features) to improve predictive capability over single-source models</li>
+                <li>Evaluated model performance under evolving data conditions, demonstrating adaptability to real-time market updates</li>
+                <li>Showcased applied AI system design, combining NLP, deep learning, and time-series modeling into a unified predictive workflow</li>
             </ul>
         </section>
 
         <section>
-            <h2 class="reveal">Repository</h2>
-            <div class="repo-card reveal reveal--scale">
-                <h3>&#x1F4C8; Real-Time S&amp;P 500 Momentum Prediction</h3>
+            <h2>Repository</h2>
+            <div class="repo-card">
+                <h3>Real-Time S&amp;P 500 Momentum Prediction</h3>
                 <p>Deep learning framework combining LSTM for time-series analysis with NLP for financial news sentiment to predict market momentum in real-time.</p>
-                <a href="https://github.com/nikhileshnarkhede/Real-Time-Evolving-Deep-Learning-Model-for-S-P-500-Momentum-and-Sentiment-Prediction" target="_blank" class="repo-link">View on GitHub &rarr;</a>
+                <a href="https://github.com/nikhileshnarkhede/Real-Time-Evolving-Deep-Learning-Model-for-S-P-500-Momentum-and-Sentiment-Prediction" target="_blank" class="repo-link">View on GitHub <span class="arrow" aria-hidden="true">&rarr;</span></a>
             </div>
         </section>
 
-        <div class="skills-section reveal reveal--scale">
+        <div class="skills-section">
             <h3>Technologies Used</h3>
-            <div class="tech-tags" data-stagger="45">
-                <span class="reveal reveal--scale">Python</span>
-                <span class="reveal reveal--scale">NLP</span>
-                <span class="reveal reveal--scale">Deep Learning</span>
-                <span class="reveal reveal--scale">LSTM</span>
-                <span class="reveal reveal--scale">Time Series Analysis</span>
-                <span class="reveal reveal--scale">Sentiment Analysis</span>
-                <span class="reveal reveal--scale">Feature Engineering</span>
-                <span class="reveal reveal--scale">Applied Machine Learning</span>
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>NLP</span>
+                <span>Deep Learning</span>
+                <span>LSTM</span>
+                <span>Time Series Analysis</span>
+                <span>Sentiment Analysis</span>
+                <span>Feature Engineering</span>
+                <span>Applied Machine Learning</span>
             </div>
         </div>
     </main>
 
     <footer class="footer">
-        <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+        <div class="footer-inner">
+            <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+            <button id="motion-toggle" type="button" hidden>Turn animations off</button>
+        </div>
     </footer>
-    <script src="../assets/js/scroll.js"></script>
+<script src="../assets/js/motion.js?v=20270105"></script>
+<script src="../assets/js/lab.js?v=20270105"></script>
+<script src="scenes/market-sentiment-prediction.js?v=20270105"></script>
 </body>
 </html>
 

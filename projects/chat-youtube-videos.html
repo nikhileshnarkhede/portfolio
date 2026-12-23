@@ -4,9 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chat with YouTube Videos | Nikhilesh Narkhede</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="project.css">
-    <link rel="stylesheet" href="../assets/css/scroll.css">
+    <link rel="stylesheet" href="../assets/css/style.css?v=20270105">
+    <link rel="stylesheet" href="project.css?v=20270105">
 </head>
 <body>
     <nav class="navbar">
@@ -21,57 +20,78 @@
     </nav>
 
     <header class="project-hero">
-        <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
-        <h1>&#x1F3AC; Chat with YouTube Videos</h1>
+        <a href="../index.html#projects" class="back-link"><span class="arrow" aria-hidden="true">&larr;</span> Back to Projects</a>
+        <h1>Chat with YouTube Videos</h1>
         <p>Retrieval-Augmented Conversational AI enabling natural language Q&amp;A over video transcripts</p>
     </header>
 
     <main class="project-detail">
+        <section class="lab">
+            <h2>How it works</h2>
+            <figure>
+                <div class="lab-frame">
+                    <canvas role="img" aria-label="A question is matched to the closest parts of a video transcript, and the answer lists the times it came from."></canvas>
+                    <ol class="lab-steps">
+                        <li><button type="button"><b>Split</b>The transcript is cut into short parts.</button></li>
+                        <li><button type="button"><b>Embed</b>Each part becomes a point. Similar meanings sit close together.</button></li>
+                        <li><button type="button"><b>Search</b>The question lands on the map and picks its nearest parts.</button></li>
+                        <li><button type="button"><b>Answer</b>A language model writes the answer from those parts only.</button></li>
+                    </ol>
+                </div>
+                <figcaption><span>Made-up example. The four steps are the ones the app follows.</span><button type="button" class="lab-again">Play again</button></figcaption>
+            </figure>
+        </section>
+
         <section>
-            <h2 class="reveal">Project Overview</h2>
-            <ul class="highlight-list reveal" data-stagger="60">
-                <li class="reveal">Designed and built an end-to-end conversational AI system enabling users to ask natural language questions about long-form YouTube videos</li>
-                <li class="reveal">Extracted and processed video transcripts, performing text chunking and preprocessing to support efficient semantic retrieval</li>
-                <li class="reveal">Generated dense vector embeddings using Sentence Transformers and HuggingFace models to capture contextual meaning</li>
-                <li class="reveal">Implemented semantic search pipelines using FAISS and ChromaDB to retrieve the most relevant transcript segments in real time</li>
-                <li class="reveal">Integrated Large Language Models (LLMs) via LangChain with OpenAI and Anthropic APIs to generate accurate, context-aware answers (RAG architecture)</li>
-                <li class="reveal">Developed an interactive Streamlit application to deliver low-latency, user-friendly conversational experiences</li>
-                <li class="reveal">Demonstrated applied NLP and GenAI system design, combining retrieval, embeddings, and generation into a production-style workflow</li>
+            <h2>Project Overview</h2>
+            <ul class="highlight-list">
+                <li>Designed and built an end-to-end conversational AI system enabling users to ask natural language questions about long-form YouTube videos</li>
+                <li>Extracted and processed video transcripts, performing text chunking and preprocessing to support efficient semantic retrieval</li>
+                <li>Generated dense vector embeddings using Sentence Transformers and HuggingFace models to capture contextual meaning</li>
+                <li>Implemented semantic search pipelines using FAISS and ChromaDB to retrieve the most relevant transcript segments in real time</li>
+                <li>Integrated Large Language Models (LLMs) via LangChain with OpenAI and Anthropic APIs to generate accurate, context-aware answers (RAG architecture)</li>
+                <li>Developed an interactive Streamlit application to deliver low-latency, user-friendly conversational experiences</li>
+                <li>Demonstrated applied NLP and GenAI system design, combining retrieval, embeddings, and generation into a production-style workflow</li>
             </ul>
         </section>
 
         <section>
-            <h2 class="reveal">Repository</h2>
-            <div class="repo-card reveal reveal--scale">
-                <h3>&#x1F4AC; Chat with YouTube Video</h3>
+            <h2>Repository</h2>
+            <div class="repo-card">
+                <h3>Chat with YouTube Video</h3>
                 <p>RAG-based conversational AI with semantic search using FAISS and ChromaDB, LLM integration via LangChain, and interactive Streamlit interface.</p>
-                <a href="https://github.com/nikhileshnarkhede/Chat_with_YouTube_Video" target="_blank" class="repo-link">View on GitHub &rarr;</a>
+                <a href="https://github.com/nikhileshnarkhede/Chat_with_YouTube_Video" target="_blank" class="repo-link">View on GitHub <span class="arrow" aria-hidden="true">&rarr;</span></a>
             </div>
         </section>
 
-        <div class="skills-section reveal reveal--scale">
+        <div class="skills-section">
             <h3>Technologies Used</h3>
-            <div class="tech-tags" data-stagger="45">
-                <span class="reveal reveal--scale">Python</span>
-                <span class="reveal reveal--scale">NLP</span>
-                <span class="reveal reveal--scale">Conversational AI</span>
-                <span class="reveal reveal--scale">RAG</span>
-                <span class="reveal reveal--scale">LLMs</span>
-                <span class="reveal reveal--scale">LangChain</span>
-                <span class="reveal reveal--scale">HuggingFace</span>
-                <span class="reveal reveal--scale">FAISS</span>
-                <span class="reveal reveal--scale">ChromaDB</span>
-                <span class="reveal reveal--scale">Vector Databases</span>
-                <span class="reveal reveal--scale">Streamlit</span>
-                <span class="reveal reveal--scale">API Integration</span>
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>NLP</span>
+                <span>Conversational AI</span>
+                <span>RAG</span>
+                <span>LLMs</span>
+                <span>LangChain</span>
+                <span>HuggingFace</span>
+                <span>FAISS</span>
+                <span>ChromaDB</span>
+                <span>Vector Databases</span>
+                <span>Streamlit</span>
+                <span>API Integration</span>
             </div>
         </div>
     </main>
 
     <footer class="footer">
-        <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+        <div class="footer-inner">
+            <p>&copy; 2025 Nikhilesh Narkhede. All rights reserved.</p>
+            <button id="motion-toggle" type="button" hidden>Turn animations off</button>
+        </div>
     </footer>
-    <script src="../assets/js/scroll.js"></script>
+<script src="../assets/js/motion.js?v=20270105"></script>
+<script src="../assets/js/lab.js?v=20270105"></script>
+<script src="scenes/chat-youtube-videos.js?v=20270105"></script>
 </body>
 </html>
 
